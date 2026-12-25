@@ -2,6 +2,6 @@
 
 module RobotLab
   module Audit
-    VERSION = '0.6.4'
+    VERSION = '0.7.0'
   end
 end
